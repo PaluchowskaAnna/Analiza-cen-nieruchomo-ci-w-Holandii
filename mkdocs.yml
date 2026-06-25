@@ -1,0 +1,22 @@
+site_name: Dokumentacja Projektu
+theme:
+  name: material
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [".", "testy"]
+          options:
+            docstring_style: google
+            show_source: true
+nav:
+  - Strona Główna: index.md
+  - Dokumentacja API: api.md
+  - Szczegóły Modułów:
+      - Scraper: scrapowanie_klasy.md
+      - GUI: gui.md
+      - Test GUI: testy.test_GUI
+      - Test Scrapowanie: testy.test_scrapowanie
+copyright: "Copyright © 2026 Anusia | Licencja: MIT"

@@ -1,0 +1,2 @@
+# Dokumentacja GUI
+::: GUI
