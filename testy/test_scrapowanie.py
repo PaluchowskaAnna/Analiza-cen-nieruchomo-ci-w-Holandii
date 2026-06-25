@@ -18,7 +18,6 @@ def test_czy_scraper_tworzy_plik_excel():
     """
         Testuje, czy scraper poprawnie tworzy plik Excel z danymi.
 
-        Test wykonuje następujące kroki:
         1. Tworzy tymczasowy plik z linkami.
         2. Inicjalizuje obiekt klasy ScraperDomek.
         3. Wywołuje metodę tworzącą bazę danych.

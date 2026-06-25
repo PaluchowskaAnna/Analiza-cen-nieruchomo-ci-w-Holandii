@@ -88,22 +88,21 @@ df_modelowy = df_modelowy.drop(columns=[
 ], errors="ignore")
 
 
-# 1. Przygotowanie zmiennych
+#  Przygotowanie zmiennych
 y = np.log(df_modelowy['Cena'])
 X = df_modelowy.drop(columns=['Cena'])
 
-# 2. Podział na zbiór treningowy (80%) i testowy (20%)
+# Podział na zbiór treningowy (80%) i testowy (20%)
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
-
-# 3. Trenowanie modelu
+# Trenowanie modelu
 model = LinearRegression()
 model.fit(X_train, y_train)
 
-# 4. Sprawdzenie wyników
+#  Sprawdzenie wyników
 y_pred = model.predict(X_test)
 
 
-# 6. Sprawdzenie, co najbardziej wpływa na cenę
+# Sprawdzenie, co najbardziej wpływa na cenę
 wagi = pd.DataFrame({'Cecha': X.columns, 'Waga': model.coef_})
 print("\nNajważniejsze cechy domu:")
 print(wagi.sort_values(by='Waga', ascending=False).head(10))

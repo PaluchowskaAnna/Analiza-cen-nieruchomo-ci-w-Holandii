@@ -112,7 +112,7 @@ class ScraperDomek:
                 f.write(link + "\n")
 
     def tworz_baze_final(self):
-        """Punkt 8: Odwiedza każdy link, pobiera dane i zapisuje do pliku baza_final.xlsx"""
+        """ Odwiedza każdy link, pobiera dane i zapisuje do pliku baza_final.xlsx"""
         with open('wszystkie_linki_ogloszen.txt', 'r') as file:
             linki = file.read().splitlines()
 

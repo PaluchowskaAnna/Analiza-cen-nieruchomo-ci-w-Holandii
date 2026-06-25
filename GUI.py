@@ -16,15 +16,12 @@ import flet as ft
 from datetime import datetime
 
 
-# # 1. Wczytanie danych
 # df = pd.read_excel("baza_do_regresji_ostateczna.xlsx")
 # df = df.iloc[:, 2:]
 #
-# # 2. Usuwamy to co usunęłaś w poprzednim modelu
 # df = df.drop(columns=['Rodzaj_PL_Dom jednorodzinny (ogólny)', 'Rodzaj_PL_Willa'])
 #
-# # 3. Definicja zmiennych (zgodnie z analizą istotności)
-# # Usuwamy: Liczba_pokoi, Czy_piwnica, Głośna okolica, Rodzaj_PL_Bungalow, Rodzaj_PL_Kamienica / Rezydencja
+# Usuwam Liczba_pokoi, Czy_piwnica, Głośna okolica, Rodzaj_PL_Bungalow, Rodzaj_PL_Kamienica / Rezydencja
 # zmienne_do_modelu = [
 #     'Rok budowy', 'Powierzchnia', 'Liczba_sypialni', 'Liczba_lazienek',
 #     'Liczba_toalet', 'Liczba_pieter', 'Czy_poddasze', 'Osiedle', 'Centrum',
@@ -37,11 +34,9 @@ from datetime import datetime
 # y = np.log(df['Cena'])
 # X = df[zmienne_do_modelu]
 #
-# # 4. Trenowanie
 # model_finalny = LinearRegression()
 # model_finalny.fit(X, y)
 #
-# # 5. Zapisanie modelu
 # joblib.dump(model_finalny, 'model_wyceny.pkl')
 
 model = joblib.load('model_wyceny.pkl')

@@ -175,7 +175,7 @@ from collections import Counter
 # SPRAWDZAM LICZEBNOŚĆ NOWYCH KOLUMN
 # kolumny_cech = ['Osiedle', 'Centrum', 'Wieś', 'Przy lesie', 'Przy wodzie', 'Spokojna okolica', 'Głośna okolica']
 
-# # Suma jedynek powie, ile jest ofert w danej kategorii
+# # Suma jedynek powie ile jest ofert w danej kategorii
 # print(df_wynikowy[kolumny_cech].sum())
 #
 # print(df_wynikowy[kolumny_cech + ['Liczba_pokoi', 'Liczba_lazienek', 'Cena']].isnull().sum())
@@ -209,7 +209,6 @@ from collections import Counter
 #     return 'Brak danych'
 
 
-# Tworzymy nową kolumnę
 # df_wynikowy['Poziom_izolacji'] = df_wynikowy['Izolacja'].apply(kategoryzuj_izolacje)
 # # print(df_wynikowy[500:600].to_string())
 #
